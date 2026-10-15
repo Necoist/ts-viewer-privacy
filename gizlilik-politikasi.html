@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TS Viewer Gizlilik Politikası</title>
+<style>
+  :root { --ink:#111827; --muted:#5B6B7B; --accent:#F59E0B; --bg:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#F8FAFC; --muted:#9aa7b4; --bg:#111827; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:20px; margin:32px 0 8px; padding-top:8px; border-top:3px solid var(--accent); }
+  p, li { margin:8px 0; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:inherit; text-decoration-color:var(--accent); text-underline-offset:3px; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid rgba(128,128,128,.35); vertical-align:top; }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="index.html">English</a></p>
+<h1>TS Viewer Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 15 Ekim 2026</p>
+
+<p><strong>Kısaca:</strong> TS Viewer'da hesap, reklam ve kendi sunucumuz yoktur. Eklediğin kanallar ve ayarların cihazında kalır. Uygulama, kanal verilerini okumak için yalnızca ThingSpeak ile konuşur.</p>
+
+<h2>1. Biz kimiz</h2>
+<p>TS Viewer, ThingSpeak kanallarının değerlerini, grafiklerini, widget'larını ve eşik bildirimlerini gösteren bir mobil uygulamadır. Geliştirici: <strong>Necoist</strong>. İletişim: <strong>info@necoist.com</strong>.</p>
+
+<h2>2. Cihazında saklanan veriler</h2>
+<p>Uygulama aşağıdakileri yalnızca cihazında saklar, bize hiçbir zaman göndermez:</p>
+<ul>
+  <li>Eklediğin kanalların listesi (kanal ID'si, kanal adı, alan adları).</li>
+  <li>Özel bir kanal için girdiğin Read API Key. Sistemin güvenli deposunda tutulur (Android Keystore / iOS Anahtar Zinciri).</li>
+  <li>Tercihlerin: tema, dil, sıcaklık birimi, grafik ayarları, bildirim eşikleri ve gösterilen bildirimlerin kısa kaydı.</li>
+</ul>
+
+<h2>3. Ağ üzerinden gönderilen veriler</h2>
+<ul>
+  <li><strong>ThingSpeak (MathWorks).</strong> Verilerini göstermek için uygulama <code>api.thingspeak.com</code> adresinden veri ister. İstekte kanal ID'si, özel kanallar için girdiğin Read API Key ve her internet isteğinde olduğu gibi IP adresin bulunur. ThingSpeak bu veriyi kendi politikalarına göre işler: <a href="https://www.mathworks.com/company/aboutus/policies_statements.html">MathWorks politikaları</a>.</li>
+  <li><strong>Arka planda kontrol.</strong> Bildirimleri açarsan uygulama kanallarını cihazından birkaç dakikada bir (Android) ya da sistem izin verdikçe (iOS) kontrol eder. Bu istekler yalnızca ThingSpeak'e gider. Bize hiçbir şey gönderilmez.</li>
+  <li><strong>Dışa aktarma.</strong> CSV dışa aktarma cihazında oluşturulur ve yalnızca sen paylaşmayı seçtiğinde sistemin paylaşım penceresine verilir.</li>
+</ul>
+
+<h2>4. İzinler</h2>
+<table>
+  <tr><th>İzin</th><th>Neden</th></tr>
+  <tr><td>İnternet / ağ durumu</td><td>ThingSpeak'ten kanal verisini okumak.</td></tr>
+  <tr><td>Bildirimler</td><td>Belirlediğin eşik uyarılarını göstermek.</td></tr>
+  <tr><td>Açılışta çalışma</td><td>Bildirimler açıksa, cihaz yeniden başladıktan sonra arka plan kontrolünü yeniden başlatmak.</td></tr>
+</table>
+<p>Uygulama konum, rehber, fotoğraf, kamera, mikrofon ya da dosya izni istemez.</p>
+
+<h2>5. Yapmadıklarımız</h2>
+<ul>
+  <li>Hesap, oturum açma ya da kullanıcı profili yoktur.</li>
+  <li>Reklam ve reklam ya da izleme SDK'sı yoktur. İleride bir sürümde reklam eklenirse, reklamlar görünmeden önce bu politika güncellenir ve yasa gerektiriyorsa uygulama senden onay ister.</li>
+  <li>Kendimize ait bir analitik veya çökme raporlama hizmeti yoktur.</li>
+  <li>Verilerini satmayız ve kanal verilerin bize ulaşmaz.</li>
+</ul>
+
+<h2>6. Çocuklar</h2>
+<p>TS Viewer çocuklara yönelik değildir ve çocuklardan bilerek veri toplamayız.</p>
+
+<h2>7. Saklama ve silme</h2>
+<p>Verilerin cihazında durur. Uygulama içinden bir kanalı kaldırdığında kayıtlı ayarları ve anahtarı da silinir. Uygulamayı kaldırmak ya da depolamasını temizlemek, uygulamanın sakladığı her şeyi siler. ThingSpeak ya da Google'ın elindeki veriler kendi saklama kurallarına tabidir.</p>
+
+<h2>8. Hakların</h2>
+<p>Kişisel verilerini tutmadığımız için bizim tarafımızda dışa aktarılacak ya da silinecek bir şey yoktur. Sorun varsa ya da KVKK ve GDPR gibi yasalardan doğan haklarını kullanmak istersen bize yazabilirsin. Doğru muhataba (kanal verin için ThingSpeak/MathWorks, reklam verisi için Google) ulaşmana yardımcı oluruz.</p>
+
+<h2>9. Değişiklikler</h2>
+<p>Uygulama değiştikçe bu politikayı güncelleyebiliriz. En üstteki tarih en son sürümü gösterir. Önemli değişiklikler uygulamanın yama notlarında da belirtilir.</p>
+
+<h2>10. İletişim</h2>
+<p><strong>Necoist</strong><br><strong>info@necoist.com</strong></p>
+</main>
+</body>
+</html>
