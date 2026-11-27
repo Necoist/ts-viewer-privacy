@@ -22,9 +22,9 @@
 <main>
 <p class="muted"><a href="index.html">English</a></p>
 <h1>TS Viewer Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 15 Ekim 2026</p>
+<p class="muted">Son güncelleme: 27 Kasım 2026</p>
 
-<p><strong>Kısaca:</strong> TS Viewer'da hesap, reklam ve kendi sunucumuz yoktur. Eklediğin kanallar ve ayarların cihazında kalır. Uygulama, kanal verilerini okumak için yalnızca ThingSpeak ile konuşur.</p>
+<p><strong>Kısaca:</strong> TS Viewer'da hesap ve kendi sunucumuz yoktur. Eklediğin kanallar ve ayarların cihazında kalır. Uygulama, kanal verilerini okumak için ThingSpeak ile konuşur. Uygulama, Google AdMob tarafından sunulan reklamlar gösterebilir; AdMob reklamları sunmak için reklam kimliği ve benzeri verileri kullanır. Yasa gerektiriyorsa uygulama önce senden onay ister.</p>
 
 <h2>1. Biz kimiz</h2>
 <p>TS Viewer, ThingSpeak kanallarının değerlerini, grafiklerini, widget'larını ve eşik bildirimlerini gösteren bir mobil uygulamadır. Geliştirici: <strong>Necoist</strong>. İletişim: <strong>info@necoist.com</strong>.</p>
@@ -41,6 +41,7 @@
 <ul>
   <li><strong>ThingSpeak (MathWorks).</strong> Verilerini göstermek için uygulama <code>api.thingspeak.com</code> adresinden veri ister. İstekte kanal ID'si, özel kanallar için girdiğin Read API Key ve her internet isteğinde olduğu gibi IP adresin bulunur. ThingSpeak bu veriyi kendi politikalarına göre işler: <a href="https://www.mathworks.com/company/aboutus/policies_statements.html">MathWorks politikaları</a>.</li>
   <li><strong>Arka planda kontrol.</strong> Bildirimleri açarsan uygulama kanallarını cihazından birkaç dakikada bir (Android) ya da sistem izin verdikçe (iOS) kontrol eder. Bu istekler yalnızca ThingSpeak'e gider. Bize hiçbir şey gönderilmez.</li>
+  <li><strong>Reklam (Google AdMob).</strong> Reklam gösterilen sürümlerde, uygulamadaki Google Mobile Ads SDK'sı reklamları yüklemek ve ölçmek için Google ile iletişim kurar. Google; cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgilerini (işletim sistemi ve uygulama sürümü gibi) ve reklam etkileşimlerini toplayıp kullanabilir; reklamları göstermek, ölçmek ve sahtekârlığı önlemek için çerez veya benzeri teknolojiler kullanabilir. Bu veri bize değil Google'a gider; biz yalnızca toplu reklam gelir ve performans raporlarını alırız. Bkz. <a href="https://policies.google.com/technologies/partner-sites">Google, hizmetlerini kullanan sitelerden veya uygulamalardan elde edilen bilgileri nasıl kullanır</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</li>
   <li><strong>Dışa aktarma.</strong> CSV dışa aktarma cihazında oluşturulur ve yalnızca sen paylaşmayı seçtiğinde sistemin paylaşım penceresine verilir.</li>
 </ul>
 
@@ -49,6 +50,7 @@
   <tr><th>İzin</th><th>Neden</th></tr>
   <tr><td>İnternet / ağ durumu</td><td>ThingSpeak'ten kanal verisini okumak.</td></tr>
   <tr><td>Bildirimler</td><td>Belirlediğin eşik uyarılarını göstermek.</td></tr>
+  <tr><td>Reklam kimliği / reklam hizmetleri (Android)</td><td>Reklam SDK'sının reklamları göstermesi ve ölçmesi. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsin.</td></tr>
   <tr><td>Açılışta çalışma</td><td>Bildirimler açıksa, cihaz yeniden başladıktan sonra arka plan kontrolünü yeniden başlatmak.</td></tr>
 </table>
 <p>Uygulama konum, rehber, fotoğraf, kamera, mikrofon ya da dosya izni istemez.</p>
@@ -56,24 +58,31 @@
 <h2>5. Yapmadıklarımız</h2>
 <ul>
   <li>Hesap, oturum açma ya da kullanıcı profili yoktur.</li>
-  <li>Reklam ve reklam ya da izleme SDK'sı yoktur. İleride bir sürümde reklam eklenirse, reklamlar görünmeden önce bu politika güncellenir ve yasa gerektiriyorsa uygulama senden onay ister.</li>
+  <li>Yukarıda anlatılan Google Mobile Ads SDK'sı dışında izleme veya analitik SDK'sı yoktur.</li>
   <li>Kendimize ait bir analitik veya çökme raporlama hizmeti yoktur.</li>
   <li>Verilerini satmayız ve kanal verilerin bize ulaşmaz.</li>
 </ul>
 
-<h2>6. Çocuklar</h2>
-<p>TS Viewer çocuklara yönelik değildir ve çocuklardan bilerek veri toplamayız.</p>
+<h2>6. Reklamlarla ilgili seçeneklerin</h2>
+<ul>
+  <li><strong>Onay.</strong> Avrupa Ekonomik Alanı, Birleşik Krallık ve yasanın gerektirdiği diğer bölgelerde uygulama, reklam istenmeden önce bir Google onay formu gösterir. Seçimini daha sonra, mümkün olduğunda, uygulamada Ayarlar altındaki reklam gizliliği seçeneklerinden değiştirebilirsin.</li>
+  <li><strong>Cihaz ayarları.</strong> Reklam kimliğini sıfırlayabilir veya reklam kişiselleştirmeyi cihaz ayarlarından kapatabilirsin (Android: Ayarlar › Gizlilik › Reklamlar).</li>
+  <li><strong>Platformlar.</strong> Reklamlar uygulamanın yalnızca bazı sürümlerinde gösterilebilir (örneğin önce Android). Reklam SDK'sı olmayan bir sürüm reklam verisi göndermez.</li>
+</ul>
 
-<h2>7. Saklama ve silme</h2>
+<h2>7. Çocuklar</h2>
+<p>TS Viewer 13 yaş altı (veya yerel yasanın belirlediği daha yüksek yaş) çocuklara yönelik değildir ve çocuklardan bilerek veri toplamayız. Çocuklara reklam göstermeyi amaçlamıyoruz.</p>
+
+<h2>8. Saklama ve silme</h2>
 <p>Verilerin cihazında durur. Uygulama içinden bir kanalı kaldırdığında kayıtlı ayarları ve anahtarı da silinir. Uygulamayı kaldırmak ya da depolamasını temizlemek, uygulamanın sakladığı her şeyi siler. ThingSpeak ya da Google'ın elindeki veriler kendi saklama kurallarına tabidir.</p>
 
-<h2>8. Hakların</h2>
+<h2>9. Hakların</h2>
 <p>Kişisel verilerini tutmadığımız için bizim tarafımızda dışa aktarılacak ya da silinecek bir şey yoktur. Sorun varsa ya da KVKK ve GDPR gibi yasalardan doğan haklarını kullanmak istersen bize yazabilirsin. Doğru muhataba (kanal verin için ThingSpeak/MathWorks, reklam verisi için Google) ulaşmana yardımcı oluruz.</p>
 
-<h2>9. Değişiklikler</h2>
+<h2>10. Değişiklikler</h2>
 <p>Uygulama değiştikçe bu politikayı güncelleyebiliriz. En üstteki tarih en son sürümü gösterir. Önemli değişiklikler uygulamanın yama notlarında da belirtilir.</p>
 
-<h2>10. İletişim</h2>
+<h2>11. İletişim</h2>
 <p><strong>Necoist</strong><br><strong>info@necoist.com</strong></p>
 </main>
 </body>
